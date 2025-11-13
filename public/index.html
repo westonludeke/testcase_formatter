@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeWars Test Case Formatter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CodeWars Test Case Formatter</h1>
+            <p class="subtitle">Transform Codewars test cases into a format suitable for local testing</p>
+        </header>
+
+        <div class="input-section">
+            <label for="input-area">Paste Codewars Test Cases Here</label>
+            <textarea id="input-area" placeholder="Paste your Codewars test cases here...&#10;&#10;Example:&#10;test.assert_equals(double_char(&quot;String&quot;),&quot;SSttrriinngg&quot;)&#10;test.assert_equals(double_char(&quot;Hello World&quot;),&quot;HHeelllloo  WWoorrlldd&quot;)"></textarea>
+            <button id="process-btn" class="btn btn-primary">Process</button>
+        </div>
+
+        <div class="output-section">
+            <label for="output-area">Transformed Test Cases</label>
+            <textarea id="output-area" readonly placeholder="Transformed test cases will appear here..."></textarea>
+            <div class="button-group">
+                <button id="copy-btn" class="btn btn-secondary">Copy</button>
+                <button id="clear-btn" class="btn btn-tertiary">Clear</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
